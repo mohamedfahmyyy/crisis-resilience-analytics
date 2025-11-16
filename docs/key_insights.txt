@@ -1,0 +1,7 @@
+CRISIS RESILIENCE ANALYSIS - KEY INSIGHTS
+======================================================================
+
+1. Most Resilient Companies: NFLX, COP, XOM, CVX, TSLA
+2. Worst Crisis: 2008_financial (avg return: -26.25%)
+3. Most Predictive Metric: volatility (correlation: 0.405)
+4. Most Resilient Sector: Energy (avg return: 8.03%)

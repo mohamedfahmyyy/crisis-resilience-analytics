@@ -1,0 +1,23 @@
+============================================================
+CRISIS RESILIENCE PREDICTION - MODEL RESULTS
+============================================================
+
+Dataset: data/processed/ml_dataset.csv
+Training samples: 185
+Test samples: 97
+Number of features: 13
+
+MODEL PERFORMANCE:
+------------------------------------------------------------
+                     train_accuracy  test_accuracy  precision    recall        f1       auc
+Logistic Regression        0.783784       0.670103   0.250000  0.033333  0.058824  0.545274
+Random Forest              0.875676       0.618557   0.266667  0.133333  0.177778  0.515423
+Gradient Boosting          1.000000       0.597938   0.285714  0.200000  0.235294  0.553234
+XGBoost                    1.000000       0.597938   0.304348  0.233333  0.264151  0.541294
+
+BEST MODEL: Logistic Regression
+Test Accuracy: 0.670
+AUC-ROC: 0.545
+
+
+============================================================
